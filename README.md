@@ -29,7 +29,7 @@ Total: **5,408** lines of code across **39** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,311 · **Forks**: 375 · **Open issues**: 93 · **Contributors**: 29
+- **Stars**: 5,312 · **Forks**: 375 · **Open issues**: 93 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -39,12 +39,12 @@ Total: **5,408** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 0 | 1 | 23 | 0 | 1 | 1 |
-| last720d | 2024-12-28 | 0 | 1 | 25 | 0 | 15 | 7 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 0 | 1 | 23 | 0 | 1 | 1 |
+| last720d | 2024-12-30 | 0 | 1 | 25 | 0 | 15 | 7 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for ai-shell lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:06:52Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:48Z._
